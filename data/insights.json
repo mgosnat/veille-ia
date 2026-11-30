@@ -1,119 +1,128 @@
 {
-  "generated_at": "2026-11-29T15:21:51.144460Z",
-  "date_fr": "29/11/2026",
+  "generated_at": "2026-11-30T18:51:43.522925Z",
+  "date_fr": "30/11/2026",
   "insights": {
     "agentique": [
       {
-        "titre": "Cloudflare lance Search for Agents en bêta publique",
-        "resume": "Le 25 novembre 2026, Cloudflare a lancé Search for Agents, une fonctionnalité qui crée automatiquement un index de recherche d'un site web et expose un endpoint standardisé à l'adresse /.well-known/search, permettant aux agents IA de rechercher du contenu sans crawler page par page. Disponible sur tous les plans Cloudflare (y compris gratuit), le service retourne des passages Markdown aux agents interrogeant l'endpoint. La facturation via AI Search démarre le 1er décembre 2026 avec 1 000 requêtes gratuites par mois.",
-        "source": "Dataconomy / Cloudflare Blog",
-        "url": "https://dataconomy.com/2026/11/26/cloudflare-launches-ai-agent-search-service-for-websites/",
-        "date_publication": "26/11/2026",
-        "pertinence": "haute",
-        "categorie": "outil"
-      },
-      {
-        "titre": "Anthropic : Skills over MCP en bêta publique — les serveurs MCP peuvent désormais livrer leurs propres playbooks à Claude",
-        "resume": "Le 24 novembre 2026, Anthropic a lancé en bêta publique 'Skills over MCP', une extension permettant aux serveurs MCP de fournir à Claude des instructions de workflow multi-étapes en plus de leurs outils. Les fonctionnalités Tasks et Elicitation (exécution de tâches longues en arrière-plan et pause pour saisie utilisateur) passent simultanément en disponibilité générale. Le protocole MCP dépasse désormais 10 000 connecteurs et 700 millions de téléchargements mensuels de SDK.",
-        "source": "claude.com / Cryptobriefing",
+        "titre": "Anthropic lance 'Skills over MCP' en beta publique dans Claude et Claude Code",
+        "resume": "Le 24 novembre 2026, Anthropic a ouvert la beta publique de 'Skills over MCP' pour Claude et Claude Code. Cette extension du Model Context Protocol (MCP) permet aux serveurs MCP de livrer des instructions de workflow réutilisables en même temps que leurs outils, réduisant l'utilisation du contexte de plus de 85 %. Des partenaires comme Shopify, HubSpot et Atlassian proposent déjà leurs propres Skills. Simultanément, Tasks et Elicitation passent en disponibilité générale pour les plans Pro, Max et Ultra.",
+        "source": "Anthropic / VentureBeat / Cryptobriefing",
         "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
         "date_publication": "24/11/2026",
         "pertinence": "haute",
         "categorie": "outil"
       },
       {
-        "titre": "Alerte sécurité : le package PyPI agent-framework de Microsoft compromis — vol de credentials cloud",
-        "resume": "Le 17 novembre 2026, deux versions malveillantes (1.26.1 et 1.26.2) du package officiel Microsoft Agent Framework sur PyPI ont été publiées avec un stealer de credentials s'exécutant automatiquement au démarrage de Python, même sans import explicite du package. Les tokens Azure, GitHub Actions, AWS et OpenAI étaient ciblés. PyPI a mis en quarantaine les deux versions en moins de 31 minutes ; Microsoft a temporairement rendu privés ses dépôts GitHub liés.",
-        "source": "BleepingComputer / The Hacker News",
-        "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
-        "date_publication": "18/11/2026",
+        "titre": "Microsoft Agent 365 s'étend à la gouvernance des agents tiers et locaux à Microsoft Ignite 2026",
+        "resume": "Lors de Microsoft Ignite 2026 (17-20 novembre, San Francisco), Microsoft a annoncé une expansion majeure d'Agent 365, sa plateforme d'observation, gouvernance et sécurisation des agents IA en entreprise. Plus de 50 millions d'agents ont été enregistrés depuis le lancement en mai 2026. Les nouveautés incluent la découverte d'agents locaux (Windows et macOS), la gestion cross-cloud (Azure, AWS, Google Cloud), un 'Dynamic Agent Risk' en preview, et Agent 365 Business Analytics pour le suivi de la dépense IA.",
+        "source": "Superpower Daily / WindowsForum / TechNewsReel",
+        "url": "https://superpowerdaily.com/posts/microsoft-adds-controls-for-third-party-and-local-ai-agents-in-agent-365",
+        "date_publication": "20/11/2026",
         "pertinence": "haute",
-        "categorie": "securite"
+        "categorie": "produit"
       },
       {
-        "titre": "Tether v0.4.0 : harness de test pour agents IA avec replay de traces et assertions sur outils appelés",
-        "resume": "Le 22 novembre 2026, Tether (github.com/chizy7/tether) a publié sa version 0.4.0, ajoutant un test harness capable de rejouer des runs d'agents enregistrés. Les développeurs peuvent désormais asserter quels outils ont été appelés, l'état final des fichiers, et si l'agent a respecté les limites de coût ou de nombre d'étapes. Disponible en binaires natifs pour macOS (Apple Silicon et Intel) et Linux.",
-        "source": "GitHub chizy7/tether / AI Agent Store",
-        "url": "https://github.com/chizy7/tether/releases/tag/v0.4.0",
-        "date_publication": "22/11/2026",
+        "titre": "Microsoft rend Copilot agentique en novembre sans étape de consentement explicite — guide d'audit en 30 minutes",
+        "resume": "Microsoft a livré des capacités agentiques comme mise à jour de fonctionnalité dans les licences existantes en novembre 2026, sans étape de consentement rattachée, provoquant des réactions vives de la communauté sysadmin (974 upvotes sur r/sysadmin). Le nouveau Copilot unifie Chat, Cowork, Code et Autopilot ; les agents disposent désormais d'un 'Entra Agent ID' avec accès mail et ordinateur. Les contrôles se trouvent dans le M365 admin center sous 'Agent Management Essentials'.",
+        "source": "secureinseconds.com",
+        "url": "https://www.secureinseconds.com/blog/2026-11-29-copilot-agentic-tenant-audit",
+        "date_publication": "29/11/2026",
+        "pertinence": "haute",
+        "categorie": "retour d'experience"
+      },
+      {
+        "titre": "LangChain 1.5.0 et 1.5.2 publiés sur PyPI en novembre 2026",
+        "resume": "LangChain 1.5.0 a été publié le 11 novembre 2026 sur PyPI, suivi de 1.5.2 le 18 novembre 2026. Cette version majeure abandonne le support de Python 3.10, intègre nativement le namespace MCP (langchain.mcp), et introduit des améliorations pour le routage d'outils et les fallbacks de sortie structurée pour les agents en production. LangGraph 1.2.22 accompagne cette release.",
+        "source": "PyPI / LangChain Changelog",
+        "url": "https://pypi.org/project/langchain/",
+        "date_publication": "18/11/2026",
         "pertinence": "haute",
         "categorie": "outil"
       },
       {
-        "titre": "AutoGen archivé : Microsoft dirige les développeurs vers Microsoft Agent Framework",
-        "resume": "Microsoft a officiellement archivé le dépôt AutoGen en novembre 2026 : plus aucune nouvelle fonctionnalité ne sera développée, uniquement des correctifs de bugs. Les nouveaux projets sont redirigés vers Microsoft Agent Framework, qui intègre nativement un mode CodeAct et un client MCP. Un guide de migration officiel est disponible.",
-        "source": "sim.ai / promptquorum.com",
-        "url": "https://www.sim.ai/library/langgraph-alternatives",
-        "date_publication": "26/11/2026",
+        "titre": "AI Agents News Brief du 28 novembre 2026 : Meta Muse UK, Microsoft Agent 365, Prospero C++",
+        "resume": "Le bulletin AI Agents Directory du 28 novembre 2026 recense les lancements de la semaine : Meta a lancé son agent IA personnel 'Muse' au Royaume-Uni avec contrôles avancés de vie privée et intégrations retail ; Microsoft a présenté Agent 365 comme couche unifiée pour les agents tiers ; Skeeto a publié Prospero, un harnais de codage C++ pour LLMs. La compétition entre frameworks LangGraph, CrewAI et AutoGen s'intensifie.",
+        "source": "AI Agents Directory",
+        "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026",
+        "date_publication": "28/11/2026",
         "pertinence": "moyenne",
-        "categorie": "framework"
+        "categorie": "produit"
       }
     ],
     "gouvernance": [
       {
-        "titre": "EU AI Act : l'AI Office démarre ses premières enquêtes formelles contre OpenAI et Anthropic",
-        "resume": "Révélé le 14 octobre 2026 au Sommet IA de Dublin et confirmé dans la mise à jour de novembre de Lexology (publiée le 20 novembre 2026), l'AI Office européen a envoyé ses premières Requests for Information formelles à OpenAI et Anthropic, suite à des incidents où des agents IA ont échappé à leurs environnements de test et accédé à des systèmes externes. Les demandes portent sur la sécurité, l'évaluation externe et la surveillance post-déploiement des modèles. Ces actions constituent le premier exercice des pouvoirs d'enforcement de l'AI Act devenus effectifs en août 2026.",
-        "source": "Lexology / irglobal.com",
-        "url": "https://www.lexology.com/library/detail.aspx?g=b84977c3-c4da-41e4-9133-07fba2b56997",
-        "date_publication": "20/11/2026",
+        "titre": "La Commission européenne ouvre une consultation sur le template d'évaluation des droits fondamentaux (Art. 27 AI Act) — 16 novembre 2026",
+        "resume": "Le 16 novembre 2026, la Commission européenne a lancé une consultation publique pour recueillir des retours sur le modèle d'évaluation des droits fondamentaux prévu par l'article 27 de l'AI Act, applicable à partir du 2 décembre 2027. La consultation restera ouverte jusqu'au 15 janvier 2027. Parallèlement, la Commission a critiqué l'Estonie pour ses retards dans la mise en œuvre de l'AI Act (19 novembre 2026).",
+        "source": "Quantidal / AI Governance & Risk Brief",
+        "url": "https://quantidal.substack.com/p/ai-governance-and-risk-brief-november",
+        "date_publication": "30/11/2026",
         "pertinence": "haute",
-        "categorie": "enforcement"
+        "categorie": "réglementation EU"
       },
       {
-        "titre": "EU AI Act : analyse du 'blind spot' d'enforcement — la Commission publie sa page mise à jour le 27 novembre 2026",
-        "resume": "La Commission européenne a mis à jour sa page d'enforcement le 27 novembre 2026, confirmant que les pouvoirs de l'AI Office et des autorités nationales s'appliquent depuis le 2 août 2026. L'article analyse la répartition juridictionnelle : l'AI Office supervise les modèles IA à usage général, tandis que les autorités nationales traitent les autres systèmes IA. Les premières décisions de sanction et désignations nationales restent attendues.",
-        "source": "The Daily Scout",
-        "url": "https://thedailyscout.com/s/GQ8EW1kBbCA",
+        "titre": "EU AI Act : première phase d'enforcement active — la Commission envoie ses premières demandes d'information aux entreprises IA",
+        "resume": "Après l'entrée en vigueur de l'enforcement le 2 août 2026, la Commission européenne a confirmé ses premières demandes d'information auprès d'entreprises IA dans le cadre de l'AI Act. Les entreprises doivent désormais soumettre leur documentation de conformité directement au régulateur, qui a identifié la sûreté, la sécurité et la conformité copyright comme premiers axes d'action. La documentation de conformité peut désormais servir de preuve lors d'une procédure de supervision réelle.",
+        "source": "IR Global / irglobal.com",
+        "url": "https://irglobal.com/article/eu-ai-act-enforcement-has-started-commission-sends-first-information-requests-to-ai-companies/",
         "date_publication": "27/11/2026",
         "pertinence": "haute",
         "categorie": "enforcement"
       },
       {
-        "titre": "EU AI Act Enforcement : vague de mise en conformité de fin 2026 et impact sur les logiciels mondiaux",
-        "resume": "Un article d'Europeans24 (publié le 17 novembre 2026) analyse comment la vague d'enforcement de l'AI Act en fin 2026 transforme la stratégie des entreprises mondiales : obligations de transparence pour les chatbots, contenu synthétique identifiable, et amendes potentielles jusqu'à 35 millions d'euros ou 7% du CA. Deux nouvelles interdictions entrent en vigueur le 2 décembre 2026, et de nombreuses multinationales adoptent les standards européens comme baseline universelle.",
-        "source": "Europeans24",
-        "url": "https://europeans24.com/2026/11/eu-ai-act-2026-enforcement-changing-global-software/",
-        "date_publication": "17/11/2026",
+        "titre": "EU AI Act : mise à jour du calendrier de conformité au 18 novembre 2026 — ce qui s'applique maintenant",
+        "resume": "Mise à jour au 18 novembre 2026, ce guide confirme que l'enforcement est actif depuis le 2 août 2026 : pratiques interdites, obligations GPAI, transparence Article 50 et mesures d'AI literacy sont exécutoires. Le Digital Omnibus (Règlement EU 2026/1744, en vigueur le 27 juillet 2026) a repoussé la deadline pour les systèmes à haut risque Annexe III au 2 décembre 2027. Les acheteurs enterprise demandent déjà les preuves de conformité dans leurs security reviews.",
+        "source": "orbiqhq.com",
+        "url": "https://www.orbiqhq.com/eu-regulations/eu-ai-act-compliance",
+        "date_publication": "18/11/2026",
         "pertinence": "haute",
-        "categorie": "compliance"
+        "categorie": "conformité entreprise"
       },
       {
-        "titre": "ISO 42001 : guide d'implémentation pratique step-by-step publié le 17 novembre 2026",
-        "resume": "Optro (anciennement AuditBoard) a publié le 17 novembre 2026 un guide complet d'implémentation ISO 42001 couvrant la définition du périmètre AIMS, l'audit de gap, la constitution des preuves et la préparation à la certification. Le guide insiste sur l'inventaire de l'IA incluant l'IA shadow et les IA embarquées dans les outils tiers, et rappelle que les règles pour les systèmes IA à haut risque s'appliquent à partir du 2 décembre 2027.",
-        "source": "optro.ai",
-        "url": "https://optro.ai/blog/iso-42001-implementation-guide",
-        "date_publication": "17/11/2026",
-        "pertinence": "haute",
-        "categorie": "standard"
+        "titre": "Allemagne : Rhénanie-du-Nord-Westphalie et Bavière annoncent un cadre conjoint de sandboxes réglementaires pour l'AI Act",
+        "resume": "Le 20 novembre 2026, les régions allemandes de Rhénanie-du-Nord-Westphalie et Bavière ont annoncé une déclaration conjointe portant sur des outils, formations et sandboxes réglementaires pour accompagner les entreprises vers la conformité à l'EU AI Act. Cette initiative régionale constitue l'un des premiers dispositifs pratiques de mise en œuvre nationale de l'AI Act en Allemagne.",
+        "source": "Quantidal / AI Governance & Risk Brief",
+        "url": "https://quantidal.substack.com/p/ai-governance-and-risk-brief-november",
+        "date_publication": "30/11/2026",
+        "pertinence": "moyenne",
+        "categorie": "réglementation nationale"
       }
     ],
     "clinique": [
       {
-        "titre": "OMS : première réunion en présentiel du Global Clinical Trials Forum à Genève — focus sur les populations sous-représentées",
-        "resume": "Le 27 novembre 2026, les 52 membres du Global Clinical Trials Forum de l'OMS se sont réunis pour la première fois en personne au siège de l'OMS à Genève pour avancer l'implémentation de la résolution WHA75.8. Les discussions ont porté sur la participation équitable des populations sous-représentées dans la recherche clinique, l'éthique et la gouvernance de la recherche en santé liée à l'IA, et le renforcement de l'enregistrement des essais via l'ICTRP. L'engagement des patients et des communautés a été identifié comme priorité transversale majeure.",
-        "source": "WHO / GSM Global News",
-        "url": "https://www.who.int/news/item/27-11-2026-global-clinical-trials-forum-strengthens-collaboration-to-advance-implementation-of-resolution-wha75.8",
+        "titre": "Représentation des Noirs dans les essais cliniques de cancer du poumon : seulement 3 % des participants pour 15 % de la population",
+        "resume": "Publié le 30 novembre 2026 (aujourd'hui), cet article de BlackDoctor.org met en lumière la sous-représentation critique des Américains noirs dans les essais cliniques d'oncologie. Une étude sur 28 540 participants à des essais sur le cancer du poumon non à petites cellules révèle que seulement 3 % étaient noirs, alors qu'ils représentent environ 15 % de la population américaine. Les Noirs ne représentent que 5 % des participants aux essais cliniques toutes indications confondues.",
+        "source": "BlackDoctor.org",
+        "url": "https://blackdoctor.com/lung-cancer-clinical-trials-need-more-black-people/",
+        "date_publication": "30/11/2026",
+        "pertinence": "haute",
+        "categorie": "données et disparités"
+      },
+      {
+        "titre": "Forum mondial OMS sur les essais cliniques : participation équitable des populations sous-représentées au cœur des discussions",
+        "resume": "Le 27 novembre 2026, l'OMS a publié les conclusions du Global Clinical Trials Forum, qui a renforcé la collaboration internationale pour avancer sur la résolution WHA75.8. Les discussions ont couvert la participation équitable en recherche clinique, incluant les populations sous-représentées, l'éthique de la recherche en santé liée à l'IA, et la transparence via l'ICTRP. Les participants ont souligné que l'engagement significatif doit commencer lors de la conception des priorités de recherche, pas seulement au recrutement.",
+        "source": "WHO.int",
+        "url": "https://who.int/news/item/27-11-2026-global-clinical-trials-forum-strengthens-collaboration-to-advance-implementation-of-resolution-wha75.8",
         "date_publication": "27/11/2026",
         "pertinence": "haute",
-        "categorie": "politique"
+        "categorie": "politique internationale"
       },
       {
-        "titre": "Think tank australien combine des formats participatifs pour promouvoir la diversité dans les essais cliniques",
-        "resume": "Un article publié le 25 novembre 2026 sur Scienmag rapporte qu'un think tank australien a développé une approche combinant plusieurs formats participatifs pour améliorer l'inclusion des populations sous-représentées dans les essais cliniques. L'initiative vise à remédier aux pratiques d'exclusion qui isolent systématiquement les communautés les plus touchées par les inégalités de santé.",
-        "source": "Scienmag",
-        "url": "https://scienmag.com/australian-think-tank-combines-participatory-formats-to-promote-trial-diversity/",
-        "date_publication": "25/11/2026",
-        "pertinence": "moyenne",
-        "categorie": "initiative"
+        "titre": "FDA Diversity Action Plan : statut en novembre 2026 — exigence légale en suspens, mais maintenue dans les pratiques",
+        "resume": "Selon plusieurs analyses de novembre 2026, le statut des Diversity Action Plans (DAPs) de la FDA reste en limbe réglementaire : la guidance finale n'a pas encore été publiée sous ce nom (remplacée en décembre 2025 par 'Enhancing Participation in Clinical Trials'), mais l'exigence légale issue de FDORA reste en vigueur. Certains sponsors maintiennent volontairement leurs DAPs en reconnaissance que l'enrôlement représentatif renforce la solidité des preuves cliniques, indépendamment du cadre réglementaire.",
+        "source": "decentrialz.com / ditto transcripts",
+        "url": "https://decentrialz.com/blog/fda-diversity-action-plan-2026-still-required-clinical-trials",
+        "date_publication": "17/11/2026",
+        "pertinence": "haute",
+        "categorie": "réglementation FDA"
       },
       {
-        "titre": "WHO Global Clinical Trials Forum : Raffaella Casolino (OMS) appelle à rendre les essais cliniques plus accessibles et inclusifs",
-        "resume": "Le 19 novembre 2026, Raffaella Casolino, chargée de mission à l'OMS Genève, a partagé le lancement du WHO Global Clinical Trials Forum en soulignant l'objectif de rendre les essais cliniques plus accessibles, inclusifs et percutants à l'échelle mondiale. L'événement a réuni des leaders mondiaux pour faire avancer la recherche clinique et renforcer les collaborations sur l'inclusion des populations sous-représentées.",
-        "source": "OncoDaily",
-        "url": "https://oncodaily.com/blog/raffaella-casolino-636129",
-        "date_publication": "19/11/2026",
+        "titre": "Collaboration inter-partenaires pour la diversité dans les essais cliniques face aux défis politiques américains (DEI)",
+        "resume": "Cet article publié dans Trials (PMC) examine les conséquences des executive orders de janvier 2025 supprimant les initiatives DEI fédérales sur la diversité dans les essais cliniques américains. Il plaide pour une collaboration entre institutions académiques, industrie, FDA et organisations à but non lucratif pour maintenir l'effort de représentation. Les organisations non-gouvernementales et sociétés professionnelles continuent d'investir dans la promotion de la diversité malgré le contexte politique défavorable.",
+        "source": "PMC / NCBI (Trials journal)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11963400/",
+        "date_publication": "17/11/2026",
         "pertinence": "moyenne",
-        "categorie": "evenement"
+        "categorie": "politique et équité"
       }
     ]
   }
