@@ -1,110 +1,110 @@
 {
-  "generated_at": "2026-12-02T01:50:44.845802Z",
-  "date_fr": "02/12/2026",
+  "generated_at": "2026-12-03T06:45:51.844496Z",
+  "date_fr": "03/12/2026",
   "insights": {
     "agentique": [
       {
-        "titre": "AKS AI Manager for Foundry : déployer des agents sur vos propres clusters Kubernetes",
-        "resume": "Microsoft Ignite 2026 a introduit AKS AI Manager for Foundry, permettant aux équipes de déployer des modèles open-weight et des agents Foundry hébergés sur leurs propres clusters AKS, tout en conservant le workflow Foundry unifié. Cette option cible les entreprises avec des exigences de souveraineté des données, de conformité et de gouvernance réseau propres à leurs environnements.",
-        "source": "Microsoft Tech Community",
-        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/run-models-and-agents-on-your-own-kubernetes-clusters-aks-at-microsoft-ignite-20/4573912",
-        "date_publication": "20/11/2026",
+        "titre": "Anthropic lance Claude Ship : trois agents pour automatiser les pull requests GitHub",
+        "resume": "Anthropic a lancé Claude Ship le 23 novembre 2026, une suite de trois agents (Code Review, PR Steward et Claude Approvals) disponibles en bêta pour les plans Team et Enterprise sur GitHub. Les agents prennent en charge la revue de code, la correction des échecs CI et les conflits de merge, ainsi que l'approbation des changements conformément à la politique d'équipe. Anthropic rapporte que l'équipe Claude Code a plus que doublé le nombre de PR mergées entre juin et septembre 2026 grâce à ce système.",
+        "source": "InfoQ / Anthropic",
+        "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/",
+        "date_publication": "24/11/2026",
         "pertinence": "haute",
         "categorie": "produit"
       },
       {
-        "titre": "Pydantic AI v2.71.0 à v2.77.0 : releases cadencées du framework d'agents Python typé",
-        "resume": "Entre le 18 et le 28 novembre 2026, Pydantic AI a publié sept versions mineures (v2.71.0 à v2.77.0). Les nouveautés incluent ModelRouter pour aiguiller les runs d'agents, CurrentTime pour injecter la date/heure courante, RequireVerification pour forcer la vérification d'un agent codeur avant de terminer, ainsi que l'ajout de nouveaux providers de gateway (Stav, Otari). Aucun breaking change depuis la v2.60.0.",
-        "source": "GitHub - pydantic/pydantic-ai Releases",
-        "url": "https://github.com/pydantic/pydantic-ai/releases",
-        "date_publication": "28/11/2026",
+        "titre": "FastMCP v4.2.0 : un catalogue de skills côté serveur pour les agents MCP",
+        "resume": "FastMCP 4.2.0, sorti le 13 novembre 2026, introduit un catalogue côté serveur permettant aux équipes de centraliser les skills d'agents dans un seul serveur MCP, évitant la distribution de dossiers séparés sur chaque machine. Les versions 4.2.1 à 4.2.6 ont suivi avec des correctifs de sécurité, de découverte de skills pour clients sans extension, et un système d'événements expérimental (SEP-3415). Le projet dépasse 25 contributeurs actifs sur GitHub.",
+        "source": "FastMCP / PrefectHQ GitHub",
+        "url": "https://github.com/PrefectHQ/fastmcp/releases",
+        "date_publication": "25/11/2026",
         "pertinence": "haute",
         "categorie": "outil"
       },
       {
-        "titre": "Top 11 frameworks open-source pour agents IA en 2026 : comparatif terrain avec métriques réelles",
-        "resume": "Article de synthèse publié fin novembre 2026 comparant 11 frameworks (LangGraph, OpenAI Agents SDK, AutoGen, CrewAI, Google ADK 2.0, Dify, Mastra, Vercel eve, Smolagents, Semantic Kernel, Haystack) avec des métriques PyPI et GitHub stars réelles au 30 novembre 2026. LangGraph mène avec 59M de téléchargements/mois ; Dify domine les stars GitHub (162k) ; eve 1.0 est devenu GA en novembre.",
-        "source": "Firecrawl Blog",
-        "url": "https://www.firecrawl.dev/blog/best-open-source-agent-frameworks",
-        "date_publication": "30/11/2026",
+        "titre": "n8n en décembre 2026 : les agents IA deviennent le cas d'usage principal",
+        "resume": "La plateforme n8n (208 000 étoiles GitHub, valorisation de 2,5 milliards de dollars) se positionne officiellement comme une plateforme d'agents IA en plus de l'automatisation classique. Des cas d'usage production documentés incluent Delivery Hero (800 demandes de déverrouillage de comptes/mois automatisées via un workflow Okta/Jira/Google) et StepStone (200+ workflows en production, réduisant le temps d'intégration de deux semaines à deux heures). Les agents support, enrichissement de leads et traitement documentaire sont désormais considérés production-ready.",
+        "source": "blog.mean.ceo / gamut.so",
+        "url": "https://blog.mean.ceo/n8n-news-december-2026/",
+        "date_publication": "03/12/2026",
         "pertinence": "haute",
-        "categorie": "outil"
+        "categorie": "cas_usage"
+      },
+      {
+        "titre": "Semaine agent (23 nov–1er déc 2026) : Maxon Agentic Licenses et mises à jour LangChain orchestration",
+        "resume": "Maxon a lancé des licences agentiques pour Cinema 4D et Autograph permettant à des agents d'exécuter des tâches en arrière-plan sur des machines séparées pendant que les artistes continuent de travailler. OpenAI a arrêté Agent Builder le 30 novembre tout en publiant une documentation complète pour les APIs multi-agents. LangChain et Managed Deep Agents ont sorti des mises à jour d'orchestration multi-agents avec un chemin de migration depuis les constructeurs visuels propriétaires.",
+        "source": "aiagentstore.ai",
+        "url": "https://aiagentstore.ai/ai-agent-news/topic/agent-collaboration/2026-12-01/detailed",
+        "date_publication": "01/12/2026",
+        "pertinence": "haute",
+        "categorie": "produit"
+      },
+      {
+        "titre": "Guide pratique LangGraph + FastMCP + PostgreSQL sur AWS : architecture multi-agents en production",
+        "resume": "Un guide architectural publié sur AWS Builder Center documente la mise en production d'une plateforme multi-agents combinant LangGraph pour l'orchestration en graphes cycliques, FastMCP pour l'appel d'outils via MCP découplé, et PostgreSQL (Amazon RDS) pour la persistance d'état et la tolérance aux pannes. L'approche permet de swapper les modèles sous-jacents sans réécrire la logique d'appel d'outils. Le déploiement est containerisé via AWS App Runner ou Amazon ECS.",
+        "source": "AWS Builder Center",
+        "url": "https://builder.aws.com/content/3JapCzZyEtegFMV4XH6X66En2Ir/architecting-a-multi-agent-platform-with-langgraph-fastmcp-and-postgresql-on-aws",
+        "date_publication": "",
+        "pertinence": "moyenne",
+        "categorie": "tutoriel"
       }
     ],
     "gouvernance": [
       {
-        "titre": "EU AI Act : l'AI Office interroge OpenAI et Anthropic avant l'échéance du 2 décembre",
-        "resume": "Le 25 novembre 2026, la Commission européenne a publié un compte-rendu indiquant que le Scientific Panel de l'AI Act a tenu sa première réunion en présentiel à Bruxelles le 23 novembre. L'AI Office a demandé à OpenAI et Anthropic des informations sur tous les incidents de 'containment breach' de modèles. Aucune décision formelle de sanction n'a été annoncée à ce stade.",
-        "source": "Disruptive Observer",
-        "url": "https://disruptive.observer/articles/eu-ai-act-december-enforcement/",
-        "date_publication": "29/11/2026",
+        "titre": "EU AI Act : deux nouvelles interdictions entrent en vigueur le 2 décembre 2026",
+        "resume": "Le 2 décembre 2026, deux nouvelles interdictions de l'Article 5 de l'AI Act (introduites par le Règlement (UE) 2026/1744 Digital Omnibus) sont devenues applicables : les systèmes générant des images intimes non consenties et les contenus pédopornographiques générés par IA. Cette même date marque la fin du délai de grâce pour le marquage technique du contenu synthétique (Article 50(2)) pour les systèmes déjà sur le marché avant le 2 août 2026. Les amendes pour non-conformité peuvent atteindre 35 millions d'euros ou 7 % du chiffre d'affaires mondial.",
+        "source": "Technori / cyberhaven.com",
+        "url": "https://technori.com/2026/12/27636-ai-act-compliance-december-2-safeguards-test/kate/",
+        "date_publication": "26/11/2026",
         "pertinence": "haute",
         "categorie": "réglementation"
       },
       {
-        "titre": "FCA publie 'Our approach to Agentic AI' : obligations des entreprises financières pour les agents IA",
-        "resume": "Le 24 novembre 2026, la Financial Conduct Authority (FCA) britannique a publié une page officielle précisant ses attentes pour les entreprises déployant des agents IA en services financiers. La FCA affirme que la responsabilité réglementaire reste sur la firme régulée (y compris vis-à-vis de fournisseurs tiers), que les agents effectuant des activités régulées nécessitent une autorisation FCA, et annonce un 'Agentic Policy Sprint' via son AI Lab.",
-        "source": "Regulation Tomorrow",
-        "url": "https://www.regulationtomorrow.com/2026/11/new-fca-webpage-our-approach-to-agentic-ai/",
+        "titre": "Global AI governance 2026 : EU AI Act, NIST et la course à réguler les agents autonomes",
+        "resume": "Publié le 24 novembre 2026, ce guide complet cartographie les 5 principaux frameworks de gouvernance IA en 2026 : EU AI Act (applicable depuis août 2026, hauts risques reportés à décembre 2027), NIST AI RMF 1.0, le MGF Agentic AI de Singapour, les régulations chinoises IA générative, et les principes OCDE. Il fournit une roadmap de conformité enterprise avec les délais critiques de décembre 2026 et décembre 2027.",
+        "source": "hungyichen.com",
+        "url": "https://www.hungyichen.com/en/insights/ai-governance-regulatory-landscape-2026",
         "date_publication": "24/11/2026",
-        "pertinence": "haute",
-        "categorie": "réglementation"
-      },
-      {
-        "titre": "FCA publie un guide de bonnes pratiques pour les agents IA personnels en services financiers",
-        "resume": "Le 30 novembre 2026, la FCA a publié des exemples concrets de bonnes et mauvaises pratiques pour les firmes interagissant avec des 'personal agents' (agents autonomes agissant pour le compte de consommateurs). Parmi les bonnes pratiques : consentement explicite et révocable, limites de transaction, vérification du mandat de l'agent. Parmi les pratiques à éviter : permettre à des agents de contourner les protections consommateurs ou d'accéder aux credentials de sécurité.",
-        "source": "Regulation Tomorrow",
-        "url": "https://www.regulationtomorrow.com/2026/12/fca-good-and-poor-practice-guide-on-personal-ai-agents/",
-        "date_publication": "30/11/2026",
-        "pertinence": "haute",
-        "categorie": "réglementation"
-      },
-      {
-        "titre": "EU AI Act : tableau de bord des échéances fin novembre 2026 — ce qui s'applique aujourd'hui",
-        "resume": "Article technique publié le 1er décembre 2026 récapitulant l'état précis des obligations de l'AI Act pour les ingénieurs : Art. 50 transparence en vigueur depuis août 2026, nouvelle interdiction sur contenus intimes non-consentis applicable au 2 décembre 2026, et obligations high-risk (Annexe III) repoussées à décembre 2027 par le Digital Omnibus. Inclut une comparaison avant/après Digital Omnibus.",
-        "source": "DEV Community",
-        "url": "https://dev.to/hussnainoffical/the-eu-ai-act-for-engineers-in-late-2026-what-actually-changes-in-your-code-pipelines-and-docs-203o",
-        "date_publication": "01/12/2026",
-        "pertinence": "haute",
-        "categorie": "conformité"
-      },
-      {
-        "titre": "BayLDA (Bavière) fait des agents IA une priorité de supervision 2027 et publie ses premières orientations",
-        "resume": "Le 3 novembre 2026, l'autorité bavaroise de protection des données (BayLDA) a désigné les agents IA comme priorité de contrôle pour 2027 et a publié ses premières orientations sur les agents IA, couvrant les questions RGPD soulevées par les agents et la manière dont le RGPD s'articule avec l'AI Act. Signal fort pour toute entreprise déployant des agents en Allemagne.",
-        "source": "Purple Mirror / AI Governance & Policy November 2026",
-        "url": "https://purplemirror.substack.com/p/eu-asia-pacific-ai-governance-and",
-        "date_publication": "30/11/2026",
-        "pertinence": "haute",
-        "categorie": "réglementation"
-      },
-      {
-        "titre": "Lancement du toolkit ISO 42001 & EU AI Act pour startups IA (AI Governance Benchmark, 30 nov. 2026)",
-        "resume": "Le 30 novembre 2026, AI Governance Benchmark a lancé un toolkit complet (249-349$) couvrant les 38 contrôles Annexe A d'ISO 42001, des templates Article 50, un exemple SaaS B2B, et un crosswalk NIST AI RMF 2026, accompagné d'un audit readiness checker gratuit. Ciblé pour les startups seed/Série A et les responsables gouvernance IA préparant des audits de stade 1 ou 2.",
-        "source": "EINPresswire",
-        "url": "https://www.einpresswire.com/article/959664395/ai-governance-benchmark-launches-2026-iso-iec-42001-eu-ai-act-startup-readiness-toolkit",
-        "date_publication": "30/11/2026",
         "pertinence": "moyenne",
-        "categorie": "outil"
+        "categorie": "analyse"
       }
     ],
     "clinique": [
       {
-        "titre": "OMS lance un portail mondial de connaissances sur l'inclusion des femmes enceintes et allaitantes en essais cliniques",
-        "resume": "Le 24 novembre 2026, l'OMS et le programme HRP ont lancé un portail mondial dédié à l'inclusion éthique et équitable des femmes enceintes et allaitantes dans les essais cliniques. Le portail fournit des frameworks pratiques, des toolkits thématiques (VIH, tuberculose) et des ressources de conception d'études pour les sponsors, comités d'éthique et institutions académiques, opérationnalisant la résolution WHA75.8.",
-        "source": "CASRAI / WHO",
-        "url": "https://casrai.org/news/who-global-clinical-trials-forum-advances-implementation-resolution-wha75-8-2026",
-        "date_publication": "29/11/2026",
+        "titre": "Nature publie une étude sur les inégalités mondiales de participation aux essais cliniques (2 déc. 2026)",
+        "resume": "Une étude en accès libre publiée dans Nature le 2 décembre 2026 démontre que les inégalités de participation aux essais cliniques sont géographiques et économiques, opérant indépendamment du fardeau de la maladie. Les résultats montrent que les capacités de recherche expliquent 15,4 % de la variance résiduelle et l'infrastructure de santé 8,3 %, soulignant qu'un financement ciblé seul est insuffisant sans investissements horizontaux en capacité locale. Les auteurs appellent à des politiques renforçant les systèmes de santé et de recherche des pays sous-représentés.",
+        "source": "Nature (open access)",
+        "url": "https://nature.com/articles/s41586-026-11334-5",
+        "date_publication": "02/12/2026",
         "pertinence": "haute",
-        "categorie": "initiative internationale"
+        "categorie": "recherche"
       },
       {
-        "titre": "Forum mondial de l'OMS sur les essais cliniques (Genève, 19-20 nov. 2026) : participation équitable au cœur des débats",
-        "resume": "Le 27 novembre 2026, l'OMS a rapporté que le Global Clinical Trials Forum s'est réuni en présentiel à Genève pour coordonner la mise en œuvre de la résolution WHA75.8. Les discussions ont porté sur la participation équitable des populations sous-représentées, la gouvernance de la recherche en santé assistée par IA, et le renforcement de la transparence via l'ICTRP. L'engagement communautaire précoce dès la conception des essais a été identifié comme priorité transversale.",
-        "source": "WHO / CASRAI",
+        "titre": "OMS lance un portail mondial pour l'inclusion des femmes enceintes et allaitantes dans les essais cliniques",
+        "resume": "Le 24 novembre 2026, l'OMS et le Programme HRP ont lancé un portail de connaissances mondial fournissant des cadres éthiques, réglementaires et méthodologiques pour inclure les femmes enceintes et allaitantes dans les essais cliniques. Cette initiative opérationnalise la résolution WHA75.8 de 2022 et vise à mettre fin à des décennies d'exclusion systématique de ces populations dans le développement de médicaments et vaccins. Le portail s'adresse aux bureaux de recherche académique, aux sponsors et aux comités d'éthique.",
+        "source": "CASRAI / WHO",
+        "url": "https://casrai.org/news/who-global-knowledge-portal-pregnant-lactating-women-clinical-trials-2026",
+        "date_publication": "24/11/2026",
+        "pertinence": "haute",
+        "categorie": "inclusion"
+      },
+      {
+        "titre": "Forum Mondial des Essais Cliniques de l'OMS : réunion en présentiel à Genève sur l'équité de participation",
+        "resume": "Les 19 et 20 novembre 2026, l'OMS a réuni 52 membres du Global Clinical Trials Forum à Genève pour la première rencontre en personne du réseau. Les discussions ont couvert la participation équitable en recherche clinique incluant les populations sous-représentées, la gouvernance de la recherche liée à l'IA, et le renforcement des registres via l'ICTRP. Les membres ont défini des mécanismes pratiques de coordination et des indicateurs de progrès jusqu'en 2027.",
+        "source": "WHO / distilinfo.com",
         "url": "https://www.who.int/news/item/27-11-2026-global-clinical-trials-forum-strengthens-collaboration-to-advance-implementation-of-resolution-wha75.8",
         "date_publication": "27/11/2026",
         "pertinence": "haute",
-        "categorie": "initiative internationale"
+        "categorie": "politique_santé_mondiale"
+      },
+      {
+        "titre": "Plaidoyer pour la diversité dans les essais cliniques face aux défis politiques américains post-DEI",
+        "resume": "Un article de recherche publié dans Trials (PMC) documente comment les ordres exécutifs de janvier 2025 supprimant les initiatives DEI ont fragilisé les exigences de diversité dans les essais cliniques américains. Les auteurs appellent à une collaboration entre parties prenantes (FDA, académie, industrie, communautés) pour maintenir la participation des populations historiquement sous-représentées malgré le retrait du gouvernement fédéral des initiatives DEI. L'article discute des implications pour les groupes les plus sous-représentés aux États-Unis.",
+        "source": "NCBI / Trials Journal",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11963400/",
+        "date_publication": "",
+        "pertinence": "moyenne",
+        "categorie": "politique_réglementaire"
       }
     ]
   }
