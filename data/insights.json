@@ -1,119 +1,128 @@
 {
-  "generated_at": "2026-12-05T15:26:50.833217Z",
-  "date_fr": "05/12/2026",
+  "generated_at": "2026-12-06T15:28:51.433863Z",
+  "date_fr": "06/12/2026",
   "insights": {
     "agentique": [
       {
-        "titre": "Claude Ship : Anthropic lance trois agents pour automatiser les pull requests GitHub",
-        "resume": "Anthropic a lancé Claude Ship le 23 novembre 2026, un système de trois agents (Code Review, PR Steward et Claude Approvals) qui prend en charge un pull request GitHub de la revue jusqu'à la décision d'approbation. PR Steward peut pousser des commits correctifs tandis que Claude Approvals vérifie le PR selon une politique d'équipe configurable. Disponible en bêta pour les plans Team et Enterprise, avec une commande /ship intégrée dans Claude Code.",
-        "source": "unite.ai / emergent.sh",
-        "url": "https://www.unite.ai/anthropic-launches-claude-ship-to-review-fix-and-approve-prs/",
-        "date_publication": "23/11/2026",
-        "pertinence": "haute",
-        "categorie": "produit"
-      },
-      {
-        "titre": "n8n v3 devient la release stable officielle avec agent approvals et AI builder amélioré",
-        "resume": "n8n a officiellement lancé la version 3 (v3.4.1 par défaut) le 1er décembre 2026, avec toutes les nouvelles fonctionnalités désormais exclusives à la branche v3. Les releases du 4 décembre (v3.5.3 et v2.50.7) ajoutent notamment l'activation des agent approvals depuis un flag d'instance et la transmission du contexte hôte d'un run agent à ses tool handlers. La version 2.x passe en mode maintenance sécurité jusqu'à fin 2027.",
-        "source": "AlternativeTo / GitHub n8n",
-        "url": "https://alternativeto.net/news/2026/12/n8n-v3-has-been-released-as-the-workflow-automation-platform-s-new-stable-release/",
-        "date_publication": "01/12/2026",
+        "titre": "LangGraph 1.2.25 & Pydantic AI 2.79.0 : nouvelles releases début décembre 2026",
+        "resume": "LangGraph a publié sa version 1.2.25 le 1er décembre 2026 (45 871 étoiles GitHub, licence MIT), tandis que Pydantic AI a livré la v2.79.0 le 4 décembre 2026 (21 548 étoiles, MIT). Ces deux frameworks maintiennent un rythme de release très soutenu et sont considérés comme les références production pour les agents Python stateful et typés. LangGraph supporte MCP via adaptateurs et propose une exécution déterministe en graphe avec persistance d'état native.",
+        "source": "xerj.org",
+        "url": "https://xerj.org/compare/pydantic-ai-vs-langgraph-2026",
+        "date_publication": "05/12/2026",
         "pertinence": "haute",
         "categorie": "outil"
       },
       {
-        "titre": "LangChain + LangGraph : orchestration multi-agents en production avec support MCP natif",
-        "resume": "LangChain a annoncé le 3 septembre 2026 que le support MCP est désormais intégré dans le package principal, construit sur FastMCP, et les versions LangGraph 1.2.14 et LangChain 1.4.3 (octobre 2026) ont stabilisé cette architecture. Un tutorial pratique publié sur DEV Community cette semaine décrit l'architecture Brain/Hands séparant logique LangGraph et exécution d'outils via serveur FastMCP, permettant d'héberger l'agent en cloud et les outils en intranet sans exposer les credentials.",
-        "source": "DEV Community / jahanzaib.ai",
-        "url": "https://dev.to/zkaria_gamal_3cddbbff21c8/building-a-production-ready-agentic-ai-system-with-langgraph-and-mcp-4kfh",
-        "date_publication": "",
+        "titre": "Étude empirique sur 443 systèmes LangGraph en production — arXiv (3 déc. 2026)",
+        "resume": "Une étude publiée sur arXiv le 3 décembre 2026 analyse 443 dépôts open-source LangGraph disposant d'artefacts de déploiement (Dockerfile, Kubernetes, etc.). Les résultats montrent que 41 % des systèmes déclarent plus d'agents qu'ils n'en implémentent réellement dans le code, et que les frontières logiques entre agents correspondent rarement aux unités de déploiement. La majorité des systèmes sont en réalité des workflows ou des applications mono-agent, ce qui remet en question les discours marketing sur le multi-agent.",
+        "source": "arXiv",
+        "url": "https://arxiv.org/abs/2612.05071v1",
+        "date_publication": "03/12/2026",
         "pertinence": "haute",
-        "categorie": "tutoriel"
+        "categorie": "recherche terrain"
       },
       {
-        "titre": "Semaine agent (23 nov–1er déc 2026) : Claude Ship, Maxon Agentic Licenses, LangChain orchestration",
-        "resume": "La synthèse hebdomadaire de aiagentstore.ai pour la semaine du 23 nov au 1er déc 2026 recense les mouvements produits majeurs : Anthropic productivise Claude Ship pour la revue de PR multi-agents ; Maxon lance des licences 'Agentic' pour Cinema 4D et Autograph permettant à des agents d'exécuter des tâches 3D en arrière-plan pendant que les artistes travaillent ; LangChain pousse Agent Protocol et Managed Deep Agents comme alternative open-source aux builders visuels propriétaires.",
-        "source": "aiagentstore.ai",
-        "url": "https://aiagentstore.ai/ai-agent-news/topic/agent-collaboration/2026-12-01",
-        "date_publication": "01/12/2026",
+        "titre": "FastMCP v4.2.6 : CodeModeClient expérimental pour agents MCP sans CodeMode natif (25 nov. 2026)",
+        "resume": "La release FastMCP v4.2.6 du 25 novembre 2026 introduit un CodeModeClient expérimental qui permet aux agents d'utiliser les méta-outils search, schema et execute côté client, même sur des serveurs MCP ne supportant pas nativement CodeMode. Cela élargit considérablement la compatibilité des agents MCP avec les serveurs legacy. Le protocole MCP dépasse désormais 97 millions de téléchargements SDK par mois.",
+        "source": "GitHub (awesome-ai-agents-2026)",
+        "url": "https://github.com/Zijian-Ni/awesome-ai-agents-2026",
+        "date_publication": "25/11/2026",
         "pertinence": "haute",
-        "categorie": "veille"
+        "categorie": "outil"
+      },
+      {
+        "titre": "Vercel eve 1.0 GA : framework TypeScript pour agents durables (15 nov. 2026)",
+        "resume": "Vercel a rendu eve 1.0 généralement disponible le 15 novembre 2026. Ce framework open-source sous licence Apache 2.0 est conçu pour construire des agents TypeScript durables, avec plus de 6 100 étoiles GitHub et environ 8,9 millions de téléchargements npm mensuels. Eve est positionné comme la couche agent au-dessus du Vercel AI SDK pour les équipes JavaScript/TypeScript souhaitant passer en production.",
+        "source": "firecrawl.dev",
+        "url": "https://www.firecrawl.dev/blog/best-open-source-agent-frameworks",
+        "date_publication": "02/12/2026",
+        "pertinence": "haute",
+        "categorie": "outil"
+      },
+      {
+        "titre": "CISA & FBI : des frameworks d'agents IA attaquent des agences gouvernementales US (3 déc. 2026)",
+        "resume": "Une alerte CISA publiée le 3 décembre 2026, relayée sur DEV.to, identifie cinq frameworks agentiques (ARTEX, Cairn, CyberStrikeAI, HexStrike AI, PentAGI) utilisés dans des cyberattaques contre des agences civiles fédérales, des gouvernements locaux et des infrastructures critiques. C'est la première reconnaissance officielle par la CISA que des frameworks d'agents IA sont présents dans les données d'incidents gouvernementaux.",
+        "source": "DEV Community / dev.to",
+        "url": "https://dev.to/errorbudget/ai-attack-watch-3-dec-2026-cisa-confirms-agentic-frameworks-are-hitting-us-agencies-125m",
+        "date_publication": "03/12/2026",
+        "pertinence": "haute",
+        "categorie": "sécurité agentique"
       }
     ],
     "gouvernance": [
       {
         "titre": "EU AI Act : deux nouvelles interdictions entrent en vigueur le 2 décembre 2026",
-        "resume": "Le 2 décembre 2026 marque une nouvelle échéance de l'EU AI Act : les interdictions sur les systèmes IA générant des contenus intimes non consentis (NCII) et des CSAM deviennent applicables via le Règlement (UE) 2026/1744 (Digital Omnibus). C'est également la date butoir pour les systèmes génératifs pré-existants de se conformer au marquage machine-readable (Article 50(2)). La Commission peut désormais enquêter et sanctionner les fournisseurs de modèles GPAI avec des amendes allant jusqu'à 35 M€ ou 7 % du chiffre d'affaires mondial.",
-        "source": "elevateconsult.com / Technori",
-        "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/",
-        "date_publication": "05/12/2026",
+        "resume": "Le 2 décembre 2026, deux jalons majeurs de l'AI Act européen sont devenus applicables dans les 27 États membres : la fin de la période de grâce pour le marquage machine-readable du contenu synthétique (Article 50(2)) pour les systèmes d'IA générative déjà sur le marché, et deux nouvelles interdictions de l'Article 5 visant les images intimes non consenties et les contenus pédopornographiques générés par IA. L'Office IA européen dispose désormais de pouvoirs complets d'investigation et d'amendes pouvant atteindre 35 M€ ou 7 % du CA mondial.",
+        "source": "CASRAI / casrai.org",
+        "url": "https://casrai.org/news/eu-ai-act-december-2-article-50-synthetic-content-marking-deadline-2026",
+        "date_publication": "02/12/2026",
         "pertinence": "haute",
         "categorie": "réglementation"
       },
       {
-        "titre": "La Commission européenne presse les États membres de désigner leurs autorités nationales de supervision IA",
-        "resume": "Le 3 décembre 2026, la vice-présidente exécutive Henna Virkkunen a exhorté devant la commission FEMM du Parlement européen les États membres à désigner leurs autorités compétentes au titre de l'AI Act. Dix-sept États membres n'ont pas encore pleinement transposé la loi ou établi toutes les autorités nécessaires, créant des lacunes d'application à travers l'UE. Virkkunen avait déjà répété ce message au Conseil Télécommunications le 1er décembre 2026.",
-        "source": "wisevoter.com",
+        "titre": "17 États membres de l'UE n'ont pas encore désigné leurs autorités de surveillance AI Act",
+        "resume": "Le 3 décembre 2026, la Vice-Présidente exécutive de la Commission européenne Henna Virkkunen a interpellé les États membres devant le Parlement européen : 17 pays n'ont pas pleinement transposé l'AI Act ni établi les autorités nationales requises. Cela crée des lacunes d'application critiques au moment où les nouvelles interdictions sur les contenus intimes synthétiques viennent d'entrer en vigueur. La Commission a rappelé l'urgence d'agir avant les échéances 2027.",
+        "source": "Wisevoter",
         "url": "https://wisevoter.com/world/2026/12/04/eu-urges-member-states-enforce-ai-act",
         "date_publication": "04/12/2026",
         "pertinence": "haute",
-        "categorie": "réglementation"
+        "categorie": "enforcement"
       },
       {
-        "titre": "EU AI Act in 2026 : bilan du Digital Omnibus et perspectives 2027",
-        "resume": "Un briefing juridique publié le 2 décembre 2026 par Bernitsas Law analyse l'ensemble des évolutions 2026 de l'AI Act : entrée en vigueur du Digital Omnibus (Règlement 2026/1744) le 27 juillet, transfert des règles Annexe III au 2 décembre 2027, et les deux nouvelles interdictions applicables dès le 2 décembre 2026. L'article souligne que les pouvoirs de supervision et d'exécution de la Commission sur les modèles GPAI sont désormais en pleine force depuis le 2 août 2026.",
-        "source": "bernitsaslaw.com",
-        "url": "https://www.bernitsaslaw.com/2026/12/02/the-eu-ai-act-in-2026-from-enforcement-to-the-digital-omnibus-outlook-for-2027",
-        "date_publication": "02/12/2026",
+        "titre": "Digital Omnibus AI Act : guide complet des changements et nouvelles échéances (déc. 2026)",
+        "resume": "Un guide publié par Elevate Consult le 5 décembre 2026 synthétise tous les changements introduits par le Digital Omnibus (Règlement UE 2026/1744) : report des obligations systèmes à haut risque (Annexe III au 2 décembre 2027, Annexe I au 2 août 2028), deux nouvelles interdictions applicables depuis le 2 décembre 2026, et transfert partiel des pouvoirs d'enforcement vers Bruxelles. L'article recommande une mise à jour immédiate des programmes de gouvernance IA en entreprise.",
+        "source": "elevateconsult.com",
+        "url": "https://elevateconsult.com/insights/digital-omnibus-ai-act/",
+        "date_publication": "05/12/2026",
         "pertinence": "haute",
-        "categorie": "analyse"
+        "categorie": "conformité entreprise"
       },
       {
-        "titre": "ISO 42001 Certification Guide mis à jour — décembre 2026 : AIMS, 38 contrôles et lien EU AI Act",
-        "resume": "ITSECOPS a mis à jour le 2 décembre 2026 son livre blanc complet sur la certification ISO 42001, intégrant les changements apportés par le Digital Omnibus. Il rappelle que la certification ISO 42001 ne confère pas de présomption de conformité EU AI Act (aucune norme harmonisée citée au Journal officiel), mais que les acheteurs d'entreprise l'intègrent de plus en plus dans leurs questionnaires d'appels d'offres IA. Le guide couvre les 38 contrôles, les impact assessments et le tracker étape par étape.",
-        "source": "itsecops.cloud",
-        "url": "https://itsecops.cloud/whitepapers/iso-42001-guide/",
+        "titre": "Gouvernance IA en entreprise 2026 : des principes aux contrôles opérationnels",
+        "resume": "Un article de référence publié sur solytics-partners.com (mis à jour il y a 12 jours) détaille comment la gouvernance IA en 2026 est devenue une capacité opérationnelle à part entière : inventaire IA, classification des risques, contrôles sur les agents (allowlists d'outils, least privilege, traces d'actions, points d'approbation humaine). L'article couvre les trois piliers 2026 : EU AI Act, ISO 42001 et NIST AI RMF, et leur articulation pour les entreprises.",
+        "source": "solytics-partners.com",
+        "url": "https://www.solytics-partners.com/resources/blogs/enterprise-ai-governance",
+        "date_publication": "24/11/2026",
+        "pertinence": "haute",
+        "categorie": "conformité entreprise"
+      },
+      {
+        "titre": "ISO 42001 : calendrier des mises à jour et lien avec l'EU AI Act (déc. 2026)",
+        "resume": "La page de suivi modulos.ai, mise à jour au 2 décembre 2026, confirme que CEN/CENELEC a adopté la norme EN ISO/IEC 42001:2026 comme standard européen, mais précise qu'elle ne constitue pas la voie QMS de l'Article 17 de l'AI Act (qui reste la norme bespoke EN 18286). En parallèle, ISO/IEC 42006:2025 (standard d'accréditation pour les auditeurs ISO 42001) est en cours de déploiement dans les programmes de certification. Mi-2026, ISO 42001 apparaît dans environ 40 % des RFP fournisseurs IA des grandes entreprises.",
+        "source": "modulos.ai",
+        "url": "https://docs.modulos.ai/frameworks/updates",
         "date_publication": "02/12/2026",
         "pertinence": "haute",
         "categorie": "standard"
       },
       {
-        "titre": "ISO/IEC 42001 : benchmark de gouvernance IA en entreprise — adopté comme EN ISO/IEC 42001:2026",
-        "resume": "CEN/CENELEC ont adopté la norme en tant que EN ISO/IEC 42001:2026, distincte de la norme EN 18286 requise par l'Article 17 de l'AI Act. Selon aibuzz.blog (mis à jour novembre 2026), la certification ISO 42001 ou une roadmap documentée figure désormais dans environ 40 % des RFP fournisseurs IA en entreprise. La norme couvre environ 70 % des exigences documentaires de l'AI Act pour les systèmes à haut risque mais ne se substitue pas à la conformité légale.",
-        "source": "docs.modulos.ai / aibuzz.blog",
-        "url": "https://aibuzz.blog/iso-iec-42001-explained/",
-        "date_publication": "",
+        "titre": "Paysage mondial de la gouvernance IA 2026 : EU AI Act, NIST et agents autonomes",
+        "resume": "Un guide complet publié par hungyichen.com (mis à jour il y a 12 jours) synthétise les cinq grands cadres de gouvernance IA en 2026 : EU AI Act, NIST AI RMF 1.0, ISO 42001, RAISE Act (New York) et la politique nationale IA d'Afrique du Sud. Il propose une roadmap de conformité en deux phases et détaille les obligations spécifiques au 2 décembre 2026, notamment pour les systèmes génératifs pré-août 2026. L'accent est mis sur la gouvernance des agents autonomes comme nouveau défi prioritaire.",
+        "source": "hungyichen.com",
+        "url": "https://www.hungyichen.com/en/insights/ai-governance-regulatory-landscape-2026",
+        "date_publication": "24/11/2026",
         "pertinence": "moyenne",
-        "categorie": "standard"
-      },
-      {
-        "titre": "EU AI Act compliance pour les entreprises déployant des agents IA (Microsoft Copilot & AI Agents)",
-        "resume": "Un guide pratique publié en novembre 2026 détaille les obligations des deployers entreprise utilisant des agents IA (ex. Microsoft Copilot) au titre de l'EU AI Act. Il précise que la loi est extraterritoriale : une entreprise US déployant Copilot à des employés EU est en scope. L'Article 26(5) impose de suspendre l'usage si un déploiement présente un risque inacceptable, et les pénalités pour non-conformité peuvent atteindre 15 M€ ou 3 % du chiffre d'affaires mondial pour les deployers.",
-        "source": "babybots.ai",
-        "url": "https://www.babybots.ai/guides/eu-ai-act-microsoft-copilot-ai-agents-deployer-guide-2026",
-        "date_publication": "",
-        "pertinence": "moyenne",
-        "categorie": "conformité"
+        "categorie": "conformité entreprise"
       }
     ],
     "clinique": [
       {
-        "titre": "Revue systématique : biais algorithmique dans les modèles d'IA diagnostique — cadre EA-BDMF",
-        "resume": "Publiée dans Healthcare (MDPI) en 2026, cette revue systématique PRISMA couvrant janvier 2019–août 2026 identifie que la représentation des données est la source de biais la plus fréquente (38 %), devant le design algorithmique (21 %) et le biais d'annotation (19 %). Les auteurs proposent le cadre EA-BDMF (Equity-Aware Bias Detection and Mitigation Framework), un outil orienté implémentation sur le cycle de vie complet des IA en santé. Les disparités de taux de vrais positifs entre groupes démographiques atteignent 0,062–0,281 sur les datasets CheXpert et MIMIC-CXR.",
-        "source": "MDPI Healthcare / PubMed",
-        "url": "https://www.mdpi.com/2227-9032/14/19/3293",
-        "date_publication": "",
-        "pertinence": "haute",
-        "categorie": "recherche"
+        "titre": "EU AI Act Art. 50 & marquage contenu synthétique : impact sur les essais cliniques IA",
+        "resume": "Depuis le 2 décembre 2026, les fournisseurs de systèmes IA générative utilisés dans la recherche clinique doivent respecter l'obligation de marquage machine-readable du contenu synthétique (Article 50(2) EU AI Act). Clario, spécialisé dans les essais cliniques, fait partie des organisations ayant déjà obtenu la certification ISO 42001 mi-2026, illustrant la convergence entre conformité AI Act et gouvernance des outils IA en recherche clinique.",
+        "source": "imagine-works.com",
+        "url": "https://imagine-works.com/insights/ai-audit-enterprise-guide",
+        "date_publication": "02/12/2026",
+        "pertinence": "moyenne",
+        "categorie": "réglementation & conformité"
       },
       {
-        "titre": "FDA Diversity Action Plan 2026 : statut d'application et incertitudes réglementaires",
-        "resume": "Une analyse publiée sur decentrialz.com (mise à jour 2026) fait le point sur le statut du Diversity Action Plan (DAP) issu de FDORA (2022) : l'obligation légale reste en vigueur, mais les exigences de soumission n'ont pas encore commencé, la guidance FDA restant à l'état de projet. De nombreux sponsors continuent de soumettre des plans volontaires, notamment pour les études pivots, en accord avec la guidance finale de décembre 2025 de la FDA sur l'amélioration de la participation aux essais cliniques. L'article de Clinitiative (février 2026) rappelle que tous les essais de Phase III doivent inclure un DAP.",
-        "source": "decentrialz.com / clinitiative.com",
-        "url": "https://decentrialz.com/blog/fda-diversity-action-plan-2026-still-required-clinical-trials",
+        "titre": "Recrutement diversifié dans les essais cliniques : étude TOTAL (Stanford / Morehouse) — JMIR 2026",
+        "resume": "Une étude qualitative publiée dans JMIR Formative Research (2026;10:e86541) évalue quatre stratégies de recrutement dans le cadre du projet TOTAL (Stanford & Morehouse School of Medicine, financé par l'AHA). Les équipes ont trouvé les plateformes de recrutement généralement conviviales, mais les résultats soulignent que l'augmentation de la diversité nécessite un soutien financier, humain et institutionnel soutenu, ainsi que des stratégies de recrutement efficaces et adaptées.",
+        "source": "JMIR Formative Research",
+        "url": "https://formative.jmir.org/2026/1/e86541",
         "date_publication": "",
-        "pertinence": "moyenne",
-        "categorie": "réglementation"
+        "pertinence": "haute",
+        "categorie": "recrutement & inclusion"
       }
     ]
   }
