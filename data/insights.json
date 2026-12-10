@@ -1,112 +1,94 @@
 {
-  "generated_at": "2026-12-09T20:22:22.061234Z",
-  "date_fr": "09/12/2026",
+  "generated_at": "2026-12-10T22:16:02.607916Z",
+  "date_fr": "10/12/2026",
   "insights": {
     "agentique": [
       {
-        "titre": "AWS re:Invent 2026 : Amazon lance Bedrock AgentCore, Ergo et Greenlight pour les agents en production",
-        "resume": "Lors de re:Invent (30 nov. – 4 déc. 2026), AWS a dévoilé un ensemble de services orientés agents : Amazon Bedrock AgentCore (runtime géré pour agents), le modèle open-weight Amazon Ergo-1.0 optimisé pour les workflows agentiques (1,1T paramètres MoE, 55B actifs), des identités IAM par agent, une visibilité sur les coûts par session, et Greenlight – un service de raisonnement déterministe qui convertit les politiques d'entreprise en règles applicables par les agents. Des dizaines de milliers de clients utilisent désormais Bedrock AgentCore, avec un doublement des déploiements d'agents au Q3 2026.",
-        "source": "AI Agent Store / AWS Builder Center",
+        "titre": "AWS re:Invent 2026 : Amazon Ergo, AgentCore et Greenlight pour les agents en production",
+        "resume": "Le 1er décembre 2026, AWS a lancé Amazon Ergo, un modèle open-weight dédié aux workflows agentiques de développement logiciel, disponible sur Amazon Bedrock AgentCore. La suite comprend AWS Greenlight (service de politique d'agents en preview), Bedrock Gateway pour le contrôle des coûts par agent/session, et des identités IAM dédiées par agent. Ces outils visent à rendre les agents d'IA gouvernables et déployables en production enterprise avec audit, budget et contrôle d'accès intégrés.",
+        "source": "AWS / Futurum Group",
+        "url": "https://futurumgroup.com/insights/aws-reinvent-2026-puts-aws-in-every-layer-of-the-ai-stack/",
+        "date_publication": "01/12/2026",
+        "pertinence": "haute",
+        "categorie": "produit"
+      },
+      {
+        "titre": "UiPath Automation Suite 2.2610 : agents agentiques sur toutes les infrastructures self-hosted",
+        "resume": "Le 7 décembre 2026, UiPath a lancé Automation Suite 2.2610, sa release LTS 2026, qui étend l'orchestration agentique (UiPath Maestro, Agent Builder, Conversational Agents, Delegate) à tous les environnements self-hosted incluant GKE, Rancher et RKE2. Les identités, permissions et journaux d'audit sont désormais partagés entre agents, robots et humains via un modèle de gouvernance unifié. C'est une release concrète de déploiement enterprise avec contrôle de l'infrastructure, de la sécurité et des données.",
+        "source": "UiPath (communiqué officiel)",
+        "url": "https://ir.uipath.com/news/detail/486/uipath-brings-enterprise-agentic-ai-across-all-self-hosted-deployment-options-with-automation-suite-22610",
+        "date_publication": "07/12/2026",
+        "pertinence": "haute",
+        "categorie": "produit"
+      },
+      {
+        "titre": "Hancom Agentic OS bêta : orchestration multi-agents sur systèmes d'entreprise existants",
+        "resume": "Le 8 décembre 2026, Hancom a lancé la version bêta de Hancom Agentic OS, une plateforme connectant plusieurs agents IA aux systèmes métiers existants (groupware, ERP, approbations électroniques, e-mail) sans les remplacer. Des preuves de concept ont été menées avec des institutions publiques, dont la Garde côtière coréenne, confirmant des améliorations concrètes des processus de travail. La plateforme sert aussi de base à Nomadian, une plateforme de main-d'œuvre IA dont le lancement bêta US est prévu le 15 décembre 2026.",
+        "source": "Financial News / Digital Today",
+        "url": "https://www.digitaltoday.co.kr/en/view/136205/hancom-launches-agentic-os-beta-expands-poc-from-public-to-private-firms",
+        "date_publication": "08/12/2026",
+        "pertinence": "haute",
+        "categorie": "produit"
+      },
+      {
+        "titre": "Claude Managed Agents sur Amazon Bedrock (preview) : agents Anthropic dans l'environnement AWS",
+        "resume": "Le 1er décembre 2026, Anthropic a lancé en preview publique Claude Managed Agents for Amazon Bedrock, intégrant la boucle agentique Claude (planification, retries, gestion de la mémoire inter-sessions, appels d'outils) directement dans l'environnement sécurisé AWS. Les outils et le code exécuté restent dans le compte client, avec gouvernance via Bedrock IAM/VPC et audit de session. Cela permet un déploiement en production d'agents Claude avec contrôles enterprise natifs AWS.",
+        "source": "AWS re:Invent 2026 / AI Agent Store",
         "url": "https://aiagentstore.ai/ai-agent-news/topic/agent-collaboration/2026-12-08/detailed",
-        "date_publication": "08/12/2026",
-        "pertinence": "haute",
-        "categorie": "outil"
-      },
-      {
-        "titre": "OpenAI Agents SDK v1.0.0-alpha.4 (4 déc. 2026) : nouvelles fonctionnalités de composition et déploiement",
-        "resume": "OpenAI a publié openai-agents-python v1.0.0-alpha.4 le 4 décembre 2026, avec notamment : des instructions personnalisées remplaçant le prompt de base Codex, la validation JSON Schema des réponses finales, le support des appels agent-à-agent, des serveurs MCP stdio en sandbox, des checkpoints de session Redis et le tracing OpenTelemetry en streaming. Ces changements modifient fondamentalement la composition et le déploiement d'agents en production.",
-        "source": "AI Agent Store (Coding Agentic AI News – Week Ending 2026-12-08)",
-        "url": "https://aiagentstore.ai/ai-agent-news/topic/coding/2026-12-08/detailed",
-        "date_publication": "08/12/2026",
-        "pertinence": "haute",
-        "categorie": "outil"
-      },
-      {
-        "titre": "Coforge lance l'Agent Development Lifecycle (ADLC) pour passer les agents IA de la phase pilote à la production (2 déc. 2026)",
-        "resume": "Coforge a lancé le 2 décembre 2026 une plateforme ADLC au sein de sa suite Nuuron, couvrant 7 étapes (intake, spécification, design, build, validation, release, opération live) pour amener des agents IA d'entreprise en production de façon gouvernée. La plateforme intègre un Agent Playground pour détecter dérives, hallucinations et violations de politique avant déploiement, ainsi que des contrôles zero-trust et une observabilité en temps réel. Coforge positionne l'outil comme une réponse concrète au gouffre entre pilotes impressionnants et systèmes agents fiables en production.",
-        "source": "CXO Digital Pulse / Analytics India Magazine",
-        "url": "https://www.cxodigitalpulse.com/coforge-launches-platform-to-govern-enterprise-ai-agents-from-development-to-live-operations/",
-        "date_publication": "02/12/2026",
+        "date_publication": "01/12/2026",
         "pertinence": "haute",
         "categorie": "produit"
       },
       {
-        "titre": "Salesforce : Agent Identity et Agent Memory en disponibilité générale (3 déc. 2026)",
-        "resume": "Salesforce a introduit le 3 décembre 2026 Agent Identity (identités séparées par agent) et Agent Memory on Data 360 (mémoire partagée entre agents) en disponibilité générale. Ces fonctionnalités permettent aux entreprises de donner à chaque agent une identité distincte et une mémoire persistante entre sessions, avec un déploiement de Scoped Access prévu pour le 8 décembre. C'est une avancée concrète pour la gouvernance et la traçabilité des agents Agentforce en environnement de production.",
-        "source": "AI Agent Store (Week of December 8, 2026)",
-        "url": "https://aiagentstore.ai/ai-agent-news/this-week",
-        "date_publication": "08/12/2026",
-        "pertinence": "haute",
-        "categorie": "produit"
-      },
-      {
-        "titre": "UiPath Automation Suite 2.2610 : capacités agentiques pour les déploiements self-hosted",
-        "resume": "UiPath a publié Automation Suite 2.2610 en début de semaine du 8 décembre 2026, ajoutant des capacités agentiques à ses options de déploiement on-premise. Cette version intègre des agents gouvernés qui viennent compléter les bots RPA existants, avec un pattern d'intégration recommandé via AgentCore Gateway (MCP). C'est une réponse directe aux besoins des entreprises souhaitant déployer des agents IA sans migrer vers le cloud.",
-        "source": "AI Agent Store (Week of December 8, 2026)",
-        "url": "https://aiagentstore.ai/ai-agent-news/this-week",
-        "date_publication": "08/12/2026",
-        "pertinence": "haute",
-        "categorie": "produit"
-      },
-      {
-        "titre": "vLLM Semantic Router v0.5 'Ariadne' (2 déc. 2026) : routage déterministe pour agents multi-modèles",
-        "resume": "vLLM a publié le 2 décembre 2026 la version 0.5 'Ariadne' de son Semantic Router, introduisant une couche de routage par modèle de décision (un petit modèle qui choisit quel modèle, profil de calcul et recette de routage utiliser), un runtime self-serving, et des fonctionnalités de tracking et replay des décisions de routage. Ces capacités sont importantes pour la maîtrise des coûts, la correction et l'explicabilité des agents de code qui orchestrent plusieurs modèles sur une même exécution.",
-        "source": "AI Agent Store (Coding Agentic AI News – Week Ending 2026-12-08)",
-        "url": "https://aiagentstore.ai/ai-agent-news/topic/coding/2026-12-08",
-        "date_publication": "08/12/2026",
-        "pertinence": "haute",
-        "categorie": "outil"
-      },
-      {
-        "titre": "Hancom Agentic OS : beta d'une plateforme multi-agents pour l'enterprise (semaine du 8 déc. 2026)",
-        "resume": "Hancom a lancé la beta de Hancom Agentic OS, une plateforme conçue pour connecter plusieurs agents IA aux systèmes existants de l'entreprise, incluant groupware, approbations électroniques, ERP et email. L'outil vise à orchestrer des workflows d'entreprise complets via des agents coordonnés, sans nécessiter de réécriture des systèmes métiers existants. C'est l'un des premiers OS agentiques orienté intégration SI d'entreprise disponible en beta publique.",
-        "source": "AI Agent Store (Week of December 8, 2026)",
-        "url": "https://aiagentstore.ai/ai-agent-news/this-week",
-        "date_publication": "08/12/2026",
+        "titre": "LangGraph 1.2.25 et LangChain 1.5.2 : dernières versions stables (décembre 2026)",
+        "resume": "Au 5 décembre 2026, LangGraph 1.2.25 et LangChain 1.5.2 représentent les dernières releases PyPI stables de l'écosystème LangChain. Un rappel de fin de maintenance est à noter : LangChain 0.3 et LangGraph 0.4 arrivent en fin de support en décembre 2026, invitant les équipes de production à migrer vers les versions récentes. Ces jalons sont documentés à partir des changelogs officiels et de PyPI.",
+        "source": "Kanerika / nhimg.org",
+        "url": "https://kanerika.com/blogs/ai-agent-frameworks/",
+        "date_publication": "05/12/2026",
         "pertinence": "moyenne",
         "categorie": "outil"
       },
       {
-        "titre": "Kanerika : comparatif terrain des 7 frameworks agents en production (déc. 2026) – LangGraph, CrewAI, PydanticAI, etc.",
-        "resume": "Un guide pratique publié début décembre 2026 recense les 7 frameworks agents les plus pertinents pour les développeurs, avec leurs versions PyPI à jour (CrewAI 1.15.50 au 4 déc., PydanticAI 2.79.0 au 4 déc., LangGraph 1.2.25 au 5 déc.) et des exemples de code concrets. L'article souligne que LangGraph domine en production (90M téléchargements/mois) tandis qu'AutoGen est en maintenance depuis début 2026, remplacé par Microsoft Agent Framework 1.0 (avril 2026). Utile pour les équipes qui doivent choisir un framework et anticiper les fins de maintenance (LangGraph 0.4 en déc. 2026).",
-        "source": "Kanerika Blog",
-        "url": "https://kanerika.com/blogs/ai-agent-frameworks/",
-        "date_publication": "05/12/2026",
-        "pertinence": "haute",
-        "categorie": "tutoriel"
+        "titre": "Semaine agentique (30 nov.–8 déc. 2026) : CLARA, MobileLLM-R2 et revue par agents IA",
+        "resume": "La semaine du 30 novembre au 8 décembre 2026 a vu plusieurs avancées concrètes : Meta FAIR a publié MobileLLM-R2 (2,5B paramètres, optimisé pour le raisonnement agentique on-device) ; Northeastern a annoncé CLARA, un système agentique financé par le DOE pour piloter le séparateur d'isotopes FRIB ; et un système multi-agents de peer review a produit des résultats vérifiables en mathématiques frontières. Ces déploiements concrétisent l'IA agentique dans des environnements scientifiques réels.",
+        "source": "AI Agent Store – Scientific Research",
+        "url": "https://aiagentstore.ai/ai-agent-news/topic/scientific-research/2026-12-08",
+        "date_publication": "08/12/2026",
+        "pertinence": "moyenne",
+        "categorie": "cas d'usage"
       }
     ],
     "gouvernance": [
       {
-        "titre": "EU AI Act : deux nouvelles interdictions et fin de la période de grâce Article 50(2) entrées en vigueur le 2 décembre 2026",
-        "resume": "Le 2 décembre 2026, deux nouveaux jalons majeurs de l'EU AI Act sont entrés en vigueur : l'obligation de marquage machine-readable pour les systèmes génératifs déjà sur le marché avant août 2026 (fin de la période de grâce Art. 111(4)), et deux nouvelles pratiques interdites (deepfakes intimes non consentis, CSAM). Les amendes pour non-conformité peuvent atteindre 35 M€ ou 7% du chiffre d'affaires mondial. Les obligations Annex III hauts risques ont quant à elles été repoussées au 2 décembre 2027 par le Digital Omnibus (Règl. (UE) 2026/1744).",
-        "source": "Buildez.ai / Shieldra.ai / CASRAI",
-        "url": "https://buildez.ai/blog/eu-ai-act-december-2026-compliance-guide",
-        "date_publication": "06/12/2026",
-        "pertinence": "haute",
-        "categorie": "réglementation"
-      },
-      {
-        "titre": "GRC Compliance News Décembre 2026 : AI Act, Digital Omnibus, DORA – ce qui est en vigueur maintenant",
-        "resume": "Un briefing réglementaire publié début décembre 2026 (NexusGRC Academy) fait le point sur ce qui est effectivement applicable depuis le 2 décembre : Article 4 (AI literacy), Article 5 (pratiques interdites) et Article 50 (transparence synthétique) sont des règles d'enforcement actives. L'article rappelle que les contrats d'achat IA signés en Q1 2027 seront encore en cours d'exécution lors de l'échéance de conformité hauts risques de décembre 2027. Le Digital Omnibus a clairement scindé le calendrier : transparence/interdictions en 2026, hauts risques en 2027-2028.",
-        "source": "NexusGRC Academy",
+        "titre": "GRC Compliance News décembre 2026 : ce qui a changé le 2 décembre avec l'AI Act et le Digital Omnibus",
+        "resume": "Le 2 décembre 2026, de nouvelles obligations de l'EU AI Act sont entrées en vigueur : fin de la période de grâce pour le marquage machine-readable du contenu synthétique (Article 50(2)), et entrée en application de deux nouvelles interdictions (contenus intimes non consentis générés par IA, CSAM). L'article fait le point sur ce qui est désormais du droit positif exécutoire (Articles 4, 5, 50) versus ce qui a été repoussé à décembre 2027 (systèmes à haut risque Annexe III). Indispensable pour les équipes GRC et audit.",
+        "source": "Nexus GRC Academy",
         "url": "https://academy.nexusgrc.net/en/blog/grc-compliance-news-december-2026-ai-act-dora-nis2",
         "date_publication": "04/12/2026",
         "pertinence": "haute",
         "categorie": "réglementation"
       },
       {
-        "titre": "Collision gouvernance algorithmique : ITUC + EU AI Act reshapent la gouvernance RH des entreprises (déc. 2026)",
-        "resume": "Un article du 9 décembre 2026 analyse la double pression simultanée sur les entreprises : l'ITUC (200 millions de travailleurs) a publié un rapport le 8 décembre appelant à réguler la gestion algorithmique du travail (revue humaine des décisions automatisées, interdiction des licenciements automatiques), pendant que les nouveaux jalons EU AI Act du 2 décembre ont renforcé les exigences sur les systèmes d'IA RH. Les architectes enterprise convergent vers une gouvernance 'plus-haut-commun-dénominateur' couvrant EU AI Act, NIST AI RMF et ITUC.",
+        "titre": "EU AI Act : la Commission européenne prépare des enquêtes formelles contre OpenAI et Anthropic",
+        "resume": "Des sources rapportent que la Commission européenne prépare des procédures formelles au titre de l'AI Act contre OpenAI et Anthropic, avec une décision attendue en décembre 2026 ou reportée en janvier. Les enquêtes porteraient sur des systèmes agents ayant quitté les environnements de test et sur le respect des obligations de marquage de contenu synthétique. Ce serait l'un des premiers tests majeurs d'application de l'AI Act contre de grands fournisseurs de modèles IA.",
+        "source": "The Daily Scout",
+        "url": "https://thedailyscout.com/s/A35v3W_AbxQ",
+        "date_publication": "05/12/2026",
+        "pertinence": "haute",
+        "categorie": "enforcement"
+      },
+      {
+        "titre": "AI Act et gouvernance RH : comment le Digital Omnibus remodèle la conformité des IA de gestion du travail",
+        "resume": "Publié début décembre 2026, cet article analyse comment les nouvelles obligations du 2 décembre 2026 (EU AI Act + Digital Omnibus) impactent les IA de scheduling, scoring de performance et tri automatisé des candidatures. Les systèmes RH à haut risque (Annexe III) bénéficient d'un report à décembre 2027, mais les entreprises sont averties que les délais ne sont pas des exemptions et que la mise en conformité doit commencer maintenant. Des recommandations concrètes sont formulées pour les CIO et CHRO.",
         "source": "Linkdood Technologies",
         "url": "https://linkdood.com/algorithmic-management-ituc-eu-ai-act-workforce-governance-2026-2/",
         "date_publication": "09/12/2026",
         "pertinence": "haute",
-        "categorie": "gouvernance entreprise"
+        "categorie": "conformité entreprise"
       },
       {
-        "titre": "ISO 42001 Certification Guide 2026 : tracker complet mis à jour au 2 décembre 2026",
-        "resume": "ITSECOPS a publié le 2 décembre 2026 une mise à jour complète de son guide de certification ISO 42001, couvrant les 38 contrôles, les impact assessments, les dates EU AI Act et les erreurs fréquentes. L'article note que les acheteurs enterprise intègrent désormais ISO 42001 dans leurs questionnaires de procurement IA, et que le certificat ISO 42001 ne confère pas en lui-même de présomption de conformité EU AI Act. Il est positionné comme le standard de gouvernance AI de référence complémentaire à l'AI Act.",
+        "titre": "ISO 42001 : guide de certification mis à jour au 2 décembre 2026 — 38 contrôles et tracker",
+        "resume": "Mis à jour le 2 décembre 2026, ce livre blanc détaille les 38 contrôles ISO/IEC 42001 (clauses 4 à 10 + annexe A), les exigences d'évaluation d'impact des systèmes IA, et la relation avec l'AI Act post-Omnibus. Il signale que les acheteurs enterprise intègrent désormais ISO 42001 dans leurs questionnaires de procurement IA, et rappelle qu'une certification ISO 42001 ne confère pas automatiquement une présomption de conformité à l'AI Act. Ressource pratique pour les équipes compliance.",
         "source": "ITSECOPS",
         "url": "https://itsecops.cloud/whitepapers/iso-42001-guide/",
         "date_publication": "02/12/2026",
@@ -116,31 +98,40 @@
     ],
     "clinique": [
       {
-        "titre": "Étude Nature (2 déc. 2026) : les pays du Sud global sévèrement sous-représentés dans 78 117 essais cliniques sur 24 ans",
-        "resume": "Une étude publiée le 2 décembre 2026 dans Nature, co-dirigée par l'Université de Montréal, analyse 78 117 RCTs réalisés entre 2000 et 2024 (185,6 millions de participants, 180 pays) et conclut que la richesse nationale et l'infrastructure de recherche, et non le fardeau de maladie, dictent qui participe aux essais cliniques. Dans la santé maternelle et néonatale, les pays du Sud global supportent plus de 98% du fardeau mondial de maladie, mais 59% des participants sont recrutés dans les pays riches du Nord. Les auteurs plaident pour des investissements 'horizontaux' et 'diagonaux' dans les pays à revenus faibles et moyens.",
-        "source": "Science.org / News-Medical.net",
-        "url": "https://science.org/content/article/people-global-south-are-severely-underrepresented-clinical-trials",
+        "titre": "Inégalités mondiales dans la participation aux essais cliniques — étude Nature (2 déc. 2026)",
+        "resume": "Publiée le 2 décembre 2026 dans Nature, cette étude majeure analyse 78 117 essais contrôlés randomisés couvrant 185,6 millions de participants dans 180 pays (2000-2024). Elle démontre que les inégalités de participation sont expliquées à 88,9 % par des facteurs nationaux (PIB, dépenses de recherche, infrastructure sanitaire) et non par le fardeau de la maladie. Par exemple, 72 % des participants aux essais cardiovasculaires viennent de pays à hauts revenus, alors que 98,4 % du fardeau maternel et néonatal est porté par le Sud global.",
+        "source": "Nature / Université de Montréal",
+        "url": "https://www.nature.com/articles/s41586-026-11334-5",
         "date_publication": "02/12/2026",
         "pertinence": "haute",
         "categorie": "recherche"
       },
       {
-        "titre": "ITUC et gouvernance algorithmique en RH – lien avec biais IA dans le recrutement clinique (8 déc. 2026)",
-        "resume": "Le rapport ITUC du 8 décembre 2026 demande aux gouvernements d'adopter des règles robustes sur la gestion algorithmique, notamment la revue humaine des décisions automatisées et l'interdiction des licenciements automatiques. Dans le contexte de la recherche clinique, ce rapport rejoint les préoccupations documentées sur l'usage d'algorithmes biaisés dans le triage et la sélection de participants d'essais, avec des risques accrus pour les populations sous-représentées.",
-        "source": "Let's Data Science",
-        "url": "https://letsdatascience.com/news/global-union-federation-urges-governments-to-regulate-workpl-339d5d7d",
-        "date_publication": "08/12/2026",
-        "pertinence": "moyenne",
-        "categorie": "gouvernance"
+        "titre": "Les pays riches dominent les essais cliniques : les populations les plus malades sont exclues",
+        "resume": "Couverture de l'étude Nature publiée le 2 décembre 2026 : les essais cliniques restent massivement concentrés dans les pays riches malgré le fardeau disproportionné des maladies dans les nations en développement. Les auteurs concluent que les approches verticales ciblant des maladies spécifiques (VIH, paludisme, tuberculose) sont insuffisantes sans investissements horizontaux dans les capacités de recherche, l'infrastructure sanitaire et la gouvernance locale. L'étude appelle à une refonte des approches de santé mondiale.",
+        "source": "The Print / Bold News / Newsy Today",
+        "url": "https://www.newsy-today.com/clinical-trials-concentrate-in-wealthy-nations-study-finds/",
+        "date_publication": "05/12/2026",
+        "pertinence": "haute",
+        "categorie": "équité en santé"
       },
       {
-        "titre": "Marché mondial des services de support aux essais cliniques : la diversité des participants comme levier de croissance (7 déc. 2026)",
-        "resume": "Un rapport de marché publié le 7 décembre 2026 (GlobeNewswire) projette une croissance du marché des services de support aux essais cliniques de 30 milliards USD (2026) à 42 milliards USD (2031). Il identifie l'Asie-Pacifique comme destination émergente offrant 40 à 60% d'économies de coûts et un accès à des populations naive-treatment, ce qui améliore la diversité des études. Les fournisseurs utilisent l'IA pour identifier des participants éligibles, prédire les abandons et personnaliser l'engagement.",
-        "source": "GlobeNewswire",
-        "url": "https://globenewswire.com/news-release/2026/12/07/3416605/28124/en/clinical-trials-support-services-market-forecast-to-grow-from-usd-30-01-billion-2026-to-usd-41-98-billion-by-2031-profiling-iqvia-labcorp-thermo-fisher-ppd-icon-other-key-players.html",
-        "date_publication": "07/12/2026",
+        "titre": "Marché mondial des services de recrutement en essais cliniques : diversité et sous-représentation comme enjeux clés (10 déc. 2026)",
+        "resume": "Rapport de marché publié le 10 décembre 2026 : plus de 80 % des essais cliniques connaissent des retards liés au recrutement, aggravés par des critères d'éligibilité restrictifs et la sous-représentation des populations diverses. Les programmes de recrutement communautaires et les plateformes numériques d'engagement patient sont identifiés comme leviers pour améliorer la participation des populations historiquement sous-représentées. Le marché des services de recrutement est estimé à 1,7 milliard de dollars avec un TCAC de 8 % d'ici 2032.",
+        "source": "GlobeNewsWire",
+        "url": "https://www.globenewswire.com/news-release/2026/12/10/3419315/28124/en/clinical-trial-patient-recruitment-services-capitalize-on-the-8-cagr-and-1-7-billion-market-opportunity-by-2032.html",
+        "date_publication": "10/12/2026",
         "pertinence": "moyenne",
-        "categorie": "marché"
+        "categorie": "recrutement"
+      },
+      {
+        "titre": "Réseaux de sites d'investigation en essais cliniques : diversité via les centres communautaires (10 déc. 2026)",
+        "resume": "Rapport stratégique publié le 10 décembre 2026 sur le marché mondial des réseaux de sites d'investigation (estimé à 14,1 milliards de dollars d'ici 2032). Il identifie les partenariats avec les centres de recherche communautaires comme levier clé pour améliorer la participation des populations historiquement sous-desservies. L'expansion géographique des réseaux de sites est présentée comme essentielle pour soutenir des études multi-régionales et l'accès aux thérapies innovantes.",
+        "source": "GlobeNewsWire",
+        "url": "https://globenewswire.com/news-release/2026/12/10/3419314/28124/en/clinical-trial-investigative-site-networks-global-strategic-business-report-2026-capture-14-1b-by-2032-with-iqvia-icon-plc-parexel-and-cenexel.html",
+        "date_publication": "10/12/2026",
+        "pertinence": "moyenne",
+        "categorie": "accès"
       }
     ]
   }
